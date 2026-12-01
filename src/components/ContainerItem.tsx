@@ -18,6 +18,12 @@ interface ContainerItemProps {
   onDelete: (id: string) => Promise<void>;
 }
 
+/**
+ * Wrapper card for one decrypted item: renders its children with a menu
+ * for editing (title, content, priority, attachments), copying, sharing
+ * via the Web Share API, and deleting, delegating saves and deletes to
+ * the caller.
+ */
 export function ContainerItem({ item, children, onUpdate, onDelete }: ContainerItemProps) {
   const [showMenu, setShowMenu] = useState(false);
   const [isEditing, setIsEditing] = useState(false);

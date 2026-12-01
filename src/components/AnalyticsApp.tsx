@@ -3,6 +3,11 @@ import { useItems, type DecryptedItem } from '@/lib/core';
 import { BarChart3, TrendingUp, CheckCircle2, Award, Zap, Shield } from 'lucide-react';
 import { motion } from 'framer-motion';
 
+/**
+ * Analytics screen for one vault: derives task completion rate and
+ * priority counts from decrypted items and renders summary cards for
+ * completion, total tasks, critical items and vault status.
+ */
 export function AnalyticsApp({ vaultId, encryptionKey }: { vaultId: string, encryptionKey: CryptoKey }) {
   const { items } = useItems(vaultId, encryptionKey);
 

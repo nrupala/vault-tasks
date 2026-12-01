@@ -12,6 +12,11 @@ interface QuickCreateState {
   title: string;
 }
 
+/**
+ * Calendar screen for one vault: places tasks, habits and notes on month,
+ * week and day views by due date, check-in day or creation date, with a
+ * quick-create form for new dated items.
+ */
 export function CalendarApp({ vaultId, encryptionKey }: { vaultId: string, encryptionKey: CryptoKey }) {
   const { items, createItem } = useItems(vaultId, encryptionKey);
   const [currentDate, setCurrentDate] = useState(new Date());

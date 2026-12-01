@@ -1,6 +1,11 @@
 import { Shield, Github, Heart, Lock, Mic, ArrowLeftRight, History, Trash2, Calendar } from 'lucide-react';
 import { useVault, useSettings } from '@/lib/core';
 
+/**
+ * About screen: shows the app name and version, its security model, voice
+ * entry, data portability and calendar notes, plus retention settings
+ * (history limit, retention days, auto-archive) saved through useSettings.
+ */
 export function AboutApp() {
   const { activeVault } = useVault();
   const { settings, updateSettings } = useSettings(activeVault?.id);

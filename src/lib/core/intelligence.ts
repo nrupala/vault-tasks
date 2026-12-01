@@ -8,6 +8,11 @@ export interface Recommendation {
   priority: 'low' | 'medium' | 'high';
 }
 
+/**
+ * Derives local recommendations from decrypted items: flags high
+ * want-based spending, overdue task overload, low habit streaks and
+ * related patterns, returning typed recommendations with a priority each.
+ */
 export function deriveRecommendations(items: DecryptedItem[]): Recommendation[] {
   const recommendations: Recommendation[] = [];
 
