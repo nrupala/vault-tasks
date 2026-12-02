@@ -2,7 +2,7 @@
   "name": "@vault/tasks",
   "private": true,
   "version": "1.1.9",
-  "description": "The world's most private zero-trust productivity and finance suite.",
+  "description": "Local-only encrypted task management (Vault family).",
   "author": "Nrupal Akolkar <nrupal@example.com>",
   "type": "module",
   "main": "electron/main.cjs",

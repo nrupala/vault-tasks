@@ -8,6 +8,11 @@ const DEFAULT_SETTINGS: Omit<VaultSettings, 'id'> = {
   archiveAfterDays: 30
 };
 
+/**
+ * Hook for one vault settings: loads settings from IndexedDB (seeding
+ * defaults on first use), saves updates, and provides a retention purge
+ * that trims old item history.
+ */
 export function useSettings(vaultId: string | undefined) {
   const [settings, setSettings] = useState<VaultSettings | null>(null);
 

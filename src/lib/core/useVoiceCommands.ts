@@ -8,6 +8,11 @@ export interface ParsedCommand {
   raw: string;
 }
 
+/**
+ * Hook for voice entry: listens through the device speech-recognition
+ * service where available, parses a transcript locally into a task, note,
+ * expense or habit command, and passes it to the given callback.
+ */
 export function useVoiceCommands(onCommand: (cmd: ParsedCommand) => void) {
   const [isListening, setIsListening] = useState(false);
   const [lastTranscript, setLastTranscript] = useState('');

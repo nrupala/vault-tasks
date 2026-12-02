@@ -10,6 +10,12 @@ import { AboutApp } from './components/AboutApp';
 import { AppShell } from './components/AppShell';
 import { ConfirmModal } from './components/ConfirmModal';
 
+/**
+ * Vault lock screen component: loads saved vaults, and handles creating,
+ * unlocking and deleting a vault with a password, calling onUnlock after
+ * a successful create or unlock and showing a confirmation modal before
+ * deletion.
+ */
 function VaultManager({ onUnlock }: { onUnlock: () => void }) {
   const { vaults, loadVaults, createVault, unlockVault, deleteVault } = useVault();
   const [mode, setMode] = useState<'unlock' | 'create' | 'delete'>('unlock');

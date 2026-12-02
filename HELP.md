@@ -14,7 +14,7 @@ For technical issues, please refer to the [SUPPORT.md](./SUPPORT.md) file.
 
 ### Data Import Formats
 
-Vault Tasks supports importing data in JSON and CSV formats.
+Vault Tasks supports importing data in JSON, CSV, plain text and iCalendar (.ics) formats.
 
 #### CSV Format
 The first row must be a header. Supported columns:

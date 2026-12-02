@@ -22,6 +22,11 @@ export interface VaultState {
 
 const VaultContext = createContext<VaultState | undefined>(undefined);
 
+/**
+ * Vault context provider: holds the vault list, active vault and
+ * in-memory encryption key, and provides load, create, unlock, lock and
+ * delete operations backed by IndexedDB and password-derived keys.
+ */
 export function VaultProvider({ children }: { children: ReactNode }) {
   const [activeVault, setActiveVault] = useState<Vault | null>(null);
   const [encryptionKey, setEncryptionKey] = useState<CryptoKey | null>(null);
